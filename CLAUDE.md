@@ -1,0 +1,46 @@
+# OrthoSurg — hướng dẫn cho Claude
+
+Web app (PWA) dạy nguyên lý và kỹ thuật kết hợp xương (KHX) cơ bản theo AO cho bác sĩ nội trú, bằng ca bệnh tương tác và bàn mổ 3D. Kế hoạch đầy đủ: `docs/plan.md`. Ca mẫu đầu tiên: `docs/ca-weber-b.md`.
+
+## Mục tiêu học (người học phải làm được)
+1. Chọn kiểu vững (tuyệt đối / tương đối) cho một thể gãy và giải thích.
+2. Chọn phương tiện và chức năng (ép, trung hòa, nâng đỡ, bắc cầu, néo ép).
+3. Nêu đúng thứ tự các bước chính của ca kinh điển.
+4. Nhận ra lỗi kỹ thuật trên phim sau mổ.
+
+## Công nghệ
+- Giao diện: React + TypeScript + Vite, Tailwind, shadcn/ui, i18next (Việt/Anh).
+- 3D (từ GĐ 1): React Three Fiber + drei, three-mesh-bvh, manifold-3d (Web Worker), gltf-transform.
+- 2D: Konva. Dữ liệu: Dexie, ts-fsrs, Fuse.js. Kiểm thử: Vitest, Playwright.
+- Không có backend. Deploy: GitHub Pages + Actions, HashRouter, vite-plugin-pwa.
+- Script trên PC: Python (tools/). FEBio chỉ ở GĐ 6.
+
+## Quy ước
+- **Lưu file:** mọi file của app nằm trong `D:\OrthoSurg`. Dữ liệu nặng (CT, STL gốc, file Slicer/Blender, kết quả FEBio) để trong `data/`, và `data/` nằm trong `.gitignore` — không bao giờ commit.
+- **Nội dung tách khỏi code:** JSON/Markdown trong `content/`. Trường chung: `id`, `version`, `updatedAt`, `sources[]`, `status` (`draft` | `reviewed`), văn bản song ngữ `{ vi, en }` có bản `short` (rút gọn) và `detail` (chi tiết). Chế độ học chỉ hiện nội dung `reviewed`.
+- File 3D/FEA nặng không nhúng vào JSON; JSON chỉ trỏ đường dẫn (models/*.glb).
+- **Chuyên môn:** Claude soạn nháp từ nguồn công khai, ghi nguồn, đánh dấu "CẦN XÁC MINH" chỗ chưa chắc; người dùng duyệt. Không chép nguyên văn. Hình AO Surgery Reference được phép dùng phi lợi nhuận (`docs/ao-permission.md`), kèm dòng nguồn. Implant tự sinh hình, không dùng CAD của hãng. Chỉ dùng CT/phim đã ẩn danh.
+- **Giao diện:** 5 tab Học · Ca bệnh · Bàn mổ 3D · Ôn tập · Tra cứu; nút Việt/Anh, Rút gọn/Chi tiết, dark mode. Vùng chạm ≥ 44 pt. Chạy tốt trên iPhone/iPad.
+- **Git:** commit nhỏ, message tiếng Việt.
+- **Làm việc:** từng bước, dừng chờ người dùng duyệt. Ý mới ngoài giai đoạn hiện tại ghi vào backlog, không chèn vào.
+
+## Cấu trúc thư mục
+```
+content/      bài học, implant, kỹ thuật, đường mổ, ca, quiz (JSON/MD)
+models/       xương GLB, kết quả FEA đã chuyển đổi
+febio/        mẫu .feb (không deploy)
+tools/        script Python chạy trên PC
+data/         dữ liệu nặng, KHÔNG commit (CT, STL gốc, Slicer/Blender, FEBio)
+docs/         kế hoạch, ca nháp, giấy phép
+src/features/ learn, cases, workbench3d, review, lookup
+src/lib/      content, progress, i18n, mesh, fea-io
+```
+
+## Lệnh
+- `npm run dev` — chạy localhost (mở cho mạng LAN để iPad/iPhone cùng Wi-Fi truy cập qua IP của PC).
+- `npm run build` — build bản tĩnh.
+
+## Giai đoạn hiện tại: GĐ 0 · Nền móng
+Repo, CLAUDE.md, khung tab, các nút chuyển, schema nội dung.
+Xong khi: chạy được trên PC qua localhost, mở được trên iPad cùng Wi-Fi, 1 bài mẫu hiện song ngữ.
+Tiếp theo: GĐ 1 · Bàn mổ 3D cơ bản (nhập STL, cắt ổ gãy, nẹp vít, C-arm ảo).
