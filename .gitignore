@@ -22,3 +22,6 @@ Thumbs.db
 # Email cho phép của AO: giữ trên máy, không commit
 docs/ao-permission.md
 docs/licenses/ao-permission.md
+
+# Ảnh chụp/log của Playwright MCP
+.playwright-mcp/

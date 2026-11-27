@@ -1,0 +1,39 @@
+{
+  "app": {
+    "name": "OrthoSurg",
+    "tagline": "Học kết hợp xương cơ bản theo AO"
+  },
+  "tabs": {
+    "label": "Các mục chính",
+    "learn": "Học",
+    "cases": "Ca bệnh",
+    "workbench": "Bàn mổ 3D",
+    "review": "Ôn tập",
+    "lookup": "Tra cứu"
+  },
+  "pages": {
+    "learn": "Học",
+    "cases": "Ca bệnh",
+    "workbench": "Bàn mổ 3D",
+    "review": "Ôn tập",
+    "lookup": "Tra cứu",
+    "placeholder": "Mục này đang được xây dựng."
+  },
+  "settings": {
+    "language": "Ngôn ngữ",
+    "detail": "Mức chi tiết",
+    "detailShort": "Rút gọn",
+    "detailFull": "Chi tiết",
+    "theme": "Giao diện",
+    "themeLight": "Sáng",
+    "themeDark": "Tối",
+    "themeSystem": "Theo máy",
+    "themeNext": "Giao diện: {{current}}. Bấm để chuyển sang {{next}}"
+  },
+  "lang": {
+    "vi": "VI",
+    "en": "EN",
+    "viFull": "Tiếng Việt",
+    "enFull": "Tiếng Anh"
+  }
+}

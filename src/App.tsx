@@ -1,15 +1,28 @@
-// Màn hình tạm của GĐ 0 · bước 2: chỉ để kiểm tra app chạy trên PC và iPad.
-// Khung 5 tab và các nút chuyển sẽ thay màn hình này ở bước sau.
+import { HashRouter, Navigate, Route, Routes } from 'react-router'
+import { Layout } from './app/Layout'
+import CasesPage from './features/cases/CasesPage'
+import LearnPage from './features/learn/LearnPage'
+import LookupPage from './features/lookup/LookupPage'
+import ReviewPage from './features/review/ReviewPage'
+import WorkbenchPage from './features/workbench3d/WorkbenchPage'
+import { SettingsProvider } from './lib/settings/SettingsContext'
+
 export default function App() {
   return (
-    <main className="flex min-h-dvh flex-col items-center justify-center gap-3 bg-white p-6 text-center text-slate-900 dark:bg-slate-950 dark:text-slate-100">
-      <h1 className="text-3xl font-semibold">OrthoSurg</h1>
-      <p className="text-slate-600 dark:text-slate-400">
-        Học kết hợp xương cơ bản theo AO
-      </p>
-      <p className="text-sm text-slate-500">
-        Đang chạy: {window.location.host}
-      </p>
-    </main>
+    <SettingsProvider>
+      <HashRouter>
+        <Routes>
+          <Route element={<Layout />}>
+            <Route index element={<Navigate to="/learn" replace />} />
+            <Route path="learn" element={<LearnPage />} />
+            <Route path="cases" element={<CasesPage />} />
+            <Route path="workbench" element={<WorkbenchPage />} />
+            <Route path="review" element={<ReviewPage />} />
+            <Route path="lookup" element={<LookupPage />} />
+            <Route path="*" element={<Navigate to="/learn" replace />} />
+          </Route>
+        </Routes>
+      </HashRouter>
+    </SettingsProvider>
   )
 }

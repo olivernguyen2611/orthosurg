@@ -1,0 +1,39 @@
+{
+  "app": {
+    "name": "OrthoSurg",
+    "tagline": "Learn basic AO fracture fixation"
+  },
+  "tabs": {
+    "label": "Main sections",
+    "learn": "Learn",
+    "cases": "Cases",
+    "workbench": "3D Workbench",
+    "review": "Review",
+    "lookup": "Lookup"
+  },
+  "pages": {
+    "learn": "Learn",
+    "cases": "Cases",
+    "workbench": "3D Workbench",
+    "review": "Review",
+    "lookup": "Lookup",
+    "placeholder": "This section is under construction."
+  },
+  "settings": {
+    "language": "Language",
+    "detail": "Detail level",
+    "detailShort": "Short",
+    "detailFull": "Detailed",
+    "theme": "Theme",
+    "themeLight": "Light",
+    "themeDark": "Dark",
+    "themeSystem": "System",
+    "themeNext": "Theme: {{current}}. Tap to switch to {{next}}"
+  },
+  "lang": {
+    "vi": "VI",
+    "en": "EN",
+    "viFull": "Vietnamese",
+    "enFull": "English"
+  }
+}
