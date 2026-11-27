@@ -40,7 +40,8 @@ src/lib/      content, progress, i18n, mesh, fea-io
 
 ## Lệnh
 - `npm run dev` — chạy localhost (mở cho mạng LAN để iPad/iPhone cùng Wi-Fi truy cập qua IP của PC).
-- `npm run build` — build bản tĩnh.
+- `npm run build` — build bản tĩnh (loại hẳn nội dung `draft`).
+- `npm test` — Vitest: kiểm schema nội dung và khóa vi/en của file dịch.
 
 ## Giai đoạn hiện tại: GĐ 0 · Nền móng
 Repo, CLAUDE.md, khung tab, các nút chuyển, schema nội dung.
