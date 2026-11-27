@@ -8,7 +8,7 @@ export function TabNav() {
   return (
     <nav
       aria-label={t('tabs.label')}
-      className="fixed inset-x-0 bottom-0 z-10 border-t border-slate-200 bg-white/95 pb-[env(safe-area-inset-bottom)] backdrop-blur md:static md:w-56 md:shrink-0 md:border-t-0 md:border-r md:bg-slate-50 md:pb-0 dark:border-slate-800 dark:bg-slate-950/95 md:dark:bg-slate-900"
+      className="fixed inset-x-0 bottom-0 z-10 border-t border-slate-200 bg-white/95 pb-[env(safe-area-inset-bottom)] backdrop-blur md:sticky md:top-0 md:h-dvh md:w-56 md:shrink-0 md:overflow-y-auto md:border-t-0 md:border-r md:bg-slate-50 md:pb-0 dark:border-slate-800 dark:bg-slate-950/95 md:dark:bg-slate-900"
     >
       <div className="hidden px-4 pt-5 pb-4 md:block">
         <div className="text-xl font-semibold">{t('app.name')}</div>

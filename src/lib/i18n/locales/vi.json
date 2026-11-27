@@ -35,5 +35,14 @@
     "en": "EN",
     "viFull": "Tiếng Việt",
     "enFull": "Tiếng Anh"
+  },
+  "learn": {
+    "module": "Module {{module}}",
+    "draftBadge": "Bản nháp – chưa duyệt",
+    "objectives": "Mục tiêu học",
+    "toVerify": "Cần xác minh",
+    "sources": "Nguồn",
+    "updated": "Phiên bản {{version}} · cập nhật {{date}}",
+    "empty": "Chưa có bài nào đã duyệt."
   }
 }

@@ -35,5 +35,14 @@
     "en": "EN",
     "viFull": "Vietnamese",
     "enFull": "English"
+  },
+  "learn": {
+    "module": "Module {{module}}",
+    "draftBadge": "Draft – not reviewed",
+    "objectives": "Learning objectives",
+    "toVerify": "To verify",
+    "sources": "Sources",
+    "updated": "Version {{version}} · updated {{date}}",
+    "empty": "No reviewed lessons yet."
   }
 }

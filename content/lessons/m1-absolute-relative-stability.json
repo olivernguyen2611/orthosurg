@@ -1,0 +1,121 @@
+{
+  "id": "m1-absolute-relative-stability",
+  "version": 1,
+  "updatedAt": "2026-11-27",
+  "status": "draft",
+  "module": "M1",
+  "title": {
+    "vi": "Vững tuyệt đối và vững tương đối",
+    "en": "Absolute and relative stability"
+  },
+  "objectives": [
+    {
+      "vi": "Định nghĩa vững tuyệt đối và vững tương đối, và kiểu liền xương đi kèm mỗi loại.",
+      "en": "Define absolute and relative stability and the type of bone healing each produces."
+    },
+    {
+      "vi": "Giải thích vì sao khe gãy nhỏ cần vững tuyệt đối, dựa trên thuyết biến dạng (strain) của Perren.",
+      "en": "Explain, using Perren's strain theory, why a small fracture gap needs absolute stability."
+    },
+    {
+      "vi": "Chọn kiểu vững phù hợp cho một thể gãy và nêu phương tiện tạo ra kiểu vững đó.",
+      "en": "Choose the appropriate type of stability for a fracture pattern and name the implants that provide it."
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-is-stability",
+      "heading": { "vi": "Vững là gì", "en": "What stability means" },
+      "body": {
+        "short": {
+          "vi": "Độ vững của một kết hợp xương là mức di lệch còn lại ở ổ gãy khi chịu tải. Không di lệch là vững tuyệt đối; có di lệch nhỏ, nằm trong giới hạn cho phép là vững tương đối.",
+          "en": "The stability of a fixation is how much the fragments still move at the fracture under load. No movement is absolute stability; small, tolerable movement is relative stability."
+        },
+        "detail": {
+          "vi": "Độ vững mô tả mức di lệch giữa các mảnh gãy khi ổ gãy chịu tải sinh lý sau kết hợp xương. Đây không phải câu hỏi \"chắc hay lỏng\", mà là câu hỏi \"còn cử động bao nhiêu\".\n\n- Vững tuyệt đối: dưới tải sinh lý, ổ gãy không có cử động đáng kể giữa các mảnh.\n- Vững tương đối: ổ gãy còn cử động nhỏ, có kiểm soát, đủ để kích thích tạo can mà không làm đứt mô đang liền.\n\nMức cử động ổ gãy chịu được tùy vào độ rộng khe gãy, nên kiểu vững phải chọn theo thể gãy, không theo sở thích phương tiện.",
+          "en": "Stability describes how much the fracture fragments move relative to each other under physiological load after fixation. The question is not \"rigid or loose\" but \"how much motion remains\".\n\n- Absolute stability: under physiological load there is no meaningful motion between the fragments.\n- Relative stability: small, controlled motion remains, enough to stimulate callus without disrupting the healing tissue.\n\nHow much motion a fracture tolerates depends on the width of the gap, so the type of stability is chosen from the fracture pattern, not from a preferred implant."
+        }
+      }
+    },
+    {
+      "id": "absolute-stability",
+      "heading": { "vi": "Vững tuyệt đối", "en": "Absolute stability" },
+      "body": {
+        "short": {
+          "vi": "Cần nắn chỉnh giải phẫu và ép liên mảnh (vít ép mảnh, nẹp ép, néo ép). Xương liền trực tiếp, không có can. Dùng cho gãy nội khớp và gãy đơn giản (ví dụ thân hai xương cẳng tay, mắt cá ngoài Weber B).",
+          "en": "Requires anatomical reduction and interfragmentary compression (lag screw, compression plate, tension band). Bone heals directly, without callus. Used for articular fractures and simple fractures (e.g. forearm shaft, Weber B lateral malleolus)."
+        },
+        "detail": {
+          "vi": "Cách tạo vững tuyệt đối: nắn chỉnh giải phẫu, sau đó ép các mặt gãy vào nhau để ma sát và lực ép giữ chúng không trượt. Các cách ép liên mảnh hay dùng:\n\n- Vít ép mảnh (lag screw): lỗ trượt ở vỏ gần, ren chỉ bắt ở vỏ xa.\n- Nẹp ép: ép qua lỗ nẹp động hoặc dụng cụ căng nẹp.\n- Néo ép (tension band): biến lực kéo thành lực ép ở mặt gãy, như ở bánh chè và mỏm khuỷu.\n- Nẹp trung hòa (bảo vệ): không tự tạo ép, mà bảo vệ vít ép mảnh khỏi lực xoắn và uốn.\n\nKiểu liền xương: liền xương trực tiếp (kỳ đầu). Ở chỗ hai mặt gãy tiếp xúc, các \"nón cắt\" của hủy cốt bào và tạo cốt bào đi xuyên qua đường gãy và tái tạo xương; ở khe rất hẹp, xương lấp khe trước rồi mới tái tạo. Không có can nên trên phim không thấy can; đường gãy mờ dần.\n\nChỉ định thường gặp:\n\n- Gãy nội khớp: cần mặt khớp phẳng để tránh thoái hóa khớp.\n- Gãy thân xương đơn giản cần trục và xoay chính xác, như thân hai xương cẳng tay.\n- Gãy đơn giản mà có thể nắn kín hoặc mở chính xác, như mắt cá ngoài Weber B (vít ép mảnh + nẹp trung hòa).\n\nCái giá phải trả: muốn nắn chỉnh giải phẫu thường phải bộc lộ ổ gãy, nên dễ làm tổn thương mạch nuôi mảnh xương. Liền xương trực tiếp cũng chậm hơn, nên kết hợp xương phải giữ vững trong thời gian dài.",
+          "en": "How absolute stability is achieved: anatomical reduction followed by compression of the fracture surfaces, so friction and compressive force prevent them from sliding. Common ways to compress the fragments:\n\n- Lag screw: gliding hole in the near cortex, thread engaging only the far cortex.\n- Compression plate: through the dynamic compression holes or with an articulated tension device.\n- Tension band: converts tensile force into compression at the fracture, as in the patella and olecranon.\n- Neutralisation (protection) plate: creates no compression itself but protects the lag screw from bending and torsion.\n\nType of healing: direct (primary) bone healing. Where the surfaces touch, \"cutting cones\" of osteoclasts and osteoblasts cross the fracture line and remodel it; in very narrow gaps, bone first fills the gap and then remodels. There is no callus, so none is seen on X-ray; the fracture line gradually fades.\n\nTypical indications:\n\n- Articular fractures: a congruent joint surface reduces the risk of post-traumatic arthritis.\n- Simple shaft fractures that need exact axis and rotation, such as forearm shaft fractures.\n- Simple fractures that can be reduced precisely, such as a Weber B lateral malleolus (lag screw + neutralisation plate).\n\nThe trade-off: anatomical reduction often requires exposing the fracture, which can damage the blood supply of the fragments. Direct healing is also slower, so the fixation must stay stable for a long time."
+        }
+      }
+    },
+    {
+      "id": "relative-stability",
+      "heading": { "vi": "Vững tương đối", "en": "Relative stability" },
+      "body": {
+        "short": {
+          "vi": "Nắn chỉnh chức năng (đúng chiều dài, trục, xoay) rồi bắc cầu qua ổ gãy bằng đinh nội tủy, nẹp bắc cầu hoặc cố định ngoài. Xương liền qua can. Dùng cho gãy nhiều mảnh ở thân và hành xương.",
+          "en": "Functional reduction (correct length, axis and rotation), then bridging the fracture with an intramedullary nail, bridge plate or external fixator. Bone heals with callus. Used for multifragmentary shaft and metaphyseal fractures."
+        },
+        "detail": {
+          "vi": "Cách tạo vững tương đối: không ép từng mảnh, mà nắn chỉnh chức năng (khôi phục chiều dài, trục và xoay) rồi dùng một phương tiện bắc cầu qua cả vùng gãy, neo vào đoạn xương lành ở hai đầu. Phương tiện:\n\n- Đinh nội tủy có chốt.\n- Nẹp bắc cầu (thường luồn dưới da, ít bộc lộ ổ gãy).\n- Cố định ngoài.\n\nKiểu liền xương: liền xương gián tiếp, qua can. Cử động nhỏ ở ổ gãy kích thích tạo can; can mềm (sụn) rồi can cứng, sau đó tái tạo. Trên phim thấy can là dấu hiệu liền xương đang đi đúng hướng.\n\nChỉ định thường gặp:\n\n- Gãy nhiều mảnh ở thân xương dài (ví dụ thân xương chày, thân xương đùi).\n- Gãy nhiều mảnh ở hành xương, khi không cần nắn từng mảnh.\n\nƯu điểm lớn là giữ được sinh học: không bóc tách từng mảnh, máu nuôi được bảo tồn, liền xương thường nhanh hơn. Đổi lại, nắn chỉnh chỉ cần đúng chức năng, không cần giải phẫu.",
+          "en": "How relative stability is achieved: instead of compressing each fragment, restore length, axis and rotation (functional reduction), then span the whole fracture zone with an implant anchored in intact bone at each end. Implants:\n\n- Locked intramedullary nail.\n- Bridge plate (often inserted minimally invasively, with little exposure of the fracture).\n- External fixator.\n\nType of healing: indirect healing with callus. Small motion at the fracture stimulates callus formation: soft (cartilaginous) callus, then hard callus, then remodelling. Callus on X-ray is a sign that healing is on track.\n\nTypical indications:\n\n- Multifragmentary fractures of long-bone shafts (e.g. tibial or femoral shaft).\n- Multifragmentary metaphyseal fractures where individual fragments need not be reduced.\n\nThe main advantage is biology: fragments are not stripped, the blood supply is preserved and healing is usually faster. In exchange, reduction only needs to be functionally correct, not anatomical."
+        }
+      }
+    },
+    {
+      "id": "perren-strain",
+      "heading": { "vi": "Thuyết biến dạng (strain) của Perren", "en": "Perren's strain theory" },
+      "body": {
+        "short": {
+          "vi": "Biến dạng = cử động ổ gãy ÷ độ rộng khe gãy. Khe nhỏ thì cùng một cử động gây biến dạng lớn, mô liền xương bị đứt. Vì vậy gãy đơn giản (khe nhỏ) cần vững tuyệt đối; gãy nhiều mảnh (cử động chia cho nhiều khe) chịu được vững tương đối.",
+          "en": "Strain = fracture motion ÷ gap width. In a small gap, the same motion creates high strain and tears the healing tissue. So simple fractures (small gap) need absolute stability; multifragmentary fractures (motion shared across many gaps) tolerate relative stability."
+        },
+        "detail": {
+          "vi": "Biến dạng (strain) là tỉ lệ giữa mức thay đổi độ rộng khe gãy và độ rộng ban đầu của khe: ε = ΔL / L. Mỗi loại mô chỉ sống được dưới một ngưỡng biến dạng:\n\n- Mô hạt: chịu được đến khoảng 100%.\n- Sụn: khoảng 10%.\n- Xương lá: khoảng 2%.\n\nHệ quả thực hành:\n\n- Gãy đơn giản, khe hẹp: chỉ cần cử động rất nhỏ là biến dạng đã vượt ngưỡng của xương. Nếu cố định kiểu vững tương đối, mô liền xương bị đứt liên tục, dẫn đến chậm liền hoặc khớp giả. Vì vậy cần ép để cử động gần bằng 0, tức vững tuyệt đối.\n- Gãy nhiều mảnh: tổng cử động được chia cho nhiều khe, mỗi khe chịu biến dạng thấp, nên mô có thể biệt hóa dần thành sụn rồi xương. Vững tương đối phù hợp.\n\nLỗi kinh điển: bắc cầu một ổ gãy đơn giản còn khe hở, hoặc ép một ổ gãy đơn giản nhưng không khít. Cả hai đều để lại biến dạng cao ở một khe hẹp.",
+          "en": "Strain is the change in gap width divided by the original gap width: ε = ΔL / L. Each tissue survives only below a certain strain:\n\n- Granulation tissue: up to about 100%.\n- Cartilage: about 10%.\n- Lamellar bone: about 2%.\n\nPractical consequences:\n\n- Simple fracture, narrow gap: even tiny motion exceeds the strain bone can tolerate. With relative stability, the repair tissue keeps tearing, leading to delayed union or non-union. Compression is needed so motion is close to zero, i.e. absolute stability.\n- Multifragmentary fracture: total motion is shared across many gaps, each with low strain, so tissue can differentiate into cartilage and then bone. Relative stability fits.\n\nClassic error: bridging a simple fracture that still has a gap, or compressing a simple fracture without full contact. Both leave high strain in a narrow gap."
+        }
+      }
+    },
+    {
+      "id": "choosing",
+      "heading": { "vi": "Chọn kiểu vững", "en": "Choosing the type of stability" },
+      "body": {
+        "short": {
+          "vi": "Nội khớp hoặc gãy đơn giản → vững tuyệt đối. Gãy nhiều mảnh ở thân hoặc hành xương → vững tương đối. Đừng trộn hai kiểu trên cùng một ổ gãy.",
+          "en": "Articular or simple fracture → absolute stability. Multifragmentary shaft or metaphyseal fracture → relative stability. Do not mix the two at the same fracture."
+        },
+        "detail": {
+          "vi": "Hai câu hỏi giúp chọn nhanh:\n\n- Ổ gãy có cần nắn chỉnh giải phẫu không? Mặt khớp, hoặc thân xương cần xoay chính xác như cẳng tay: có → vững tuyệt đối.\n- Ổ gãy đơn giản hay nhiều mảnh? Đơn giản (khe hẹp) → vững tuyệt đối. Nhiều mảnh → vững tương đối, nắn chỉnh chức năng, giữ máu nuôi.\n\nMột ca có thể dùng cả hai kiểu ở hai vùng khác nhau, ví dụ ép phần nội khớp bằng vít rồi bắc cầu qua vùng hành xương nhiều mảnh. Nhưng trong cùng một ổ gãy thì chọn một kiểu: ép chỗ này, để hở chỗ kia là công thức của khớp giả.\n\nGắn với ca bệnh: ca Weber B dùng vững tuyệt đối (vít ép mảnh + nẹp trung hòa); ca gãy thân xương chày nhiều mảnh dùng vững tương đối (đinh nội tủy có chốt).",
+          "en": "Two questions give a quick answer:\n\n- Does the fracture need anatomical reduction? Joint surface, or a shaft needing exact rotation such as the forearm: yes → absolute stability.\n- Is it simple or multifragmentary? Simple (narrow gap) → absolute stability. Multifragmentary → relative stability, functional reduction, preserve the blood supply.\n\nOne case can use both types in different zones, for example compressing the articular part with screws and bridging a multifragmentary metaphysis. Within a single fracture zone, however, choose one: compressing here and leaving a gap there is a recipe for non-union.\n\nLink to cases: the Weber B case uses absolute stability (lag screw + neutralisation plate); the multifragmentary tibial shaft case uses relative stability (locked intramedullary nail)."
+        }
+      }
+    }
+  ],
+  "toVerify": [
+    "Ngưỡng biến dạng mô (mô hạt ~100%, sụn ~10%, xương lá ~2%): đối chiếu với Perren 2002 và AO Principles bản 3.",
+    "Liền khe (gap healing): AO Principles nêu ngưỡng độ rộng khe cụ thể; bài đang chưa ghi số, xem có cần thêm không.",
+    "Ví dụ chỉ định 'thân xương đùi' cho vững tương đối: ý chung, nhưng gãy đơn giản thân đùi vẫn dùng đinh nội tủy; xem có cần nói rõ hơn không.",
+    "Câu 'liền xương gián tiếp thường nhanh hơn': kiểm lại cách diễn đạt theo nguồn."
+  ],
+  "related": [],
+  "sources": [
+    {
+      "title": "Perren SM. Evolution of the internal fixation of long bone fractures. The scientific basis of biological internal fixation: choosing a new balance between stability and biology. J Bone Joint Surg Br. 2002;84(8):1093–1110.",
+      "url": "https://doi.org/10.1302/0301-620X.84B8.0841093",
+      "field": "perren-strain, absolute-stability, relative-stability"
+    },
+    {
+      "title": "Buckley RE, Moran CG, Apivatthakakul T (eds). AO Principles of Fracture Management. 3rd ed. Thieme; 2018. Chương 1.3–1.5 (độ vững, liền xương, cơ sinh học).",
+      "field": "toàn bài",
+      "note": "CẦN XÁC MINH số chương"
+    },
+    {
+      "title": "AO Surgery Reference — Basic technique: absolute and relative stability",
+      "url": "https://surgeryreference.aofoundation.org/",
+      "field": "absolute-stability, relative-stability, choosing"
+    }
+  ]
+}
