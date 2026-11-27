@@ -268,7 +268,7 @@ Các quy tắc của app chấn thương chỉnh hình giữ nguyên, thêm ph�
 - **Mô hình xương:** chỉ dùng mô hình bạn tự dựng từ CT đã ẩn danh hoàn toàn (xóa thông tin trong DICOM trước khi phân đoạn), hoặc nguồn mở có giấy phép rõ như BodyParts3D, Z-Anatomy, TCIA. Ghi nguồn cho từng file.
 - **Implant:** app tự sinh hình theo loại chung. Không dùng file CAD, hình hay thông số độc quyền của hãng.
 - **Mã FEBio:** giấy phép MIT. Phần mã nào lấy hoặc chuyển ngữ từ FEBio thì giữ thông báo bản quyền và ghi trong màn hình "Nguồn & Giấy phép".
-- **Sơ đồ và văn bản:** vẽ và viết mới dựa trên mô tả công khai (AO Foundation, AO/OTA Compendium), ghi nguồn và đặt link. Văn bản không chép nguyên văn. Hình của AO Surgery Reference: bạn đã được AO cho phép dùng phi lợi nhuận, nên app dùng được kèm logo AO và dòng nguồn "AO Surgery Reference, surgeryreference.aofoundation.org"; lưu email cho phép trong repo và giữ app miễn phí. Không dùng hình từ sách hoặc app thương mại.
+- **Sơ đồ và văn bản:** vẽ và viết mới dựa trên mô tả công khai (AO Foundation, AO/OTA Compendium), ghi nguồn và đặt link. Văn bản không chép nguyên văn. Hình của AO Surgery Reference: bạn đã được AO cho phép dùng phi lợi nhuận, nên app dùng được kèm logo AO và dòng nguồn "AO Surgery Reference, surgeryreference.aofoundation.org"; lưu email cho phép trên máy (`docs/licenses/ao-permission.md`, không commit) và giữ app miễn phí. Không dùng hình từ sách hoặc app thương mại.
 - **Phim X-quang trong ca bệnh:** chỉ dùng phim đã ẩn danh (cắt tên, mã hồ sơ, ngày in trên phim). Với Radiopaedia thì chỉ đặt link.
 
 Quy trình duyệt:
@@ -339,7 +339,7 @@ Tổng quan tài liệu: [Ugwoke và cộng sự, Medicina 2023](https://www.ncb
 - [ ] Cấu hình PC đã chốt: Ryzen 7 9700X, RTX 5060 8 GB, 32 GB DDR5, SSD 1 TB. Đủ cho mọi việc trong kế hoạch; giới hạn độ nặng mô hình 3D sẽ đặt theo iPad, không theo PC
 - [ ] Thầy có tham gia duyệt nội dung không?
 - [ ] Sau này có muốn app này và app chấn thương chỉnh hình dùng chung một gói nội dung (implant, đường mổ) trong cùng một repo không?
-- [ ] Tên app: OrthoSurg (đã chốt); tên repo đề xuất: orthosurg.
+- [ ] Tên app: OrthoSurg (đã chốt); repo: olivernguyen2611/orthosurg (đã tạo).
 
 * [ ] Kiểu thao tác khi mổ 3D: đã chốt hỗ trợ song song ngón tay, Pencil và chuột, tự nhận diện và có nút chọn tay.
 

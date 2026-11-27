@@ -13,14 +13,14 @@ Web app (PWA) dạy nguyên lý và kỹ thuật kết hợp xương (KHX) cơ b
 - 3D (từ GĐ 1): React Three Fiber + drei, three-mesh-bvh, manifold-3d (Web Worker), gltf-transform.
 - 2D: Konva. Dữ liệu: Dexie, ts-fsrs, Fuse.js. Kiểm thử: Vitest, Playwright.
 - Không có backend. Deploy: GitHub Pages + Actions, HashRouter, vite-plugin-pwa.
-- Repo GitHub: **OrthoSurg** (Pages sẽ ở `/OrthoSurg/`, nên `base` của Vite đặt theo tên này khi deploy).
+- Repo GitHub: **`olivernguyen2611/orthosurg`** (chữ thường). Pages ở `https://olivernguyen2611.github.io/orthosurg/`, nên `base` của Vite khi build là `/orthosurg/` (đúng chữ thường).
 - Script trên PC: Python (tools/). FEBio chỉ ở GĐ 6.
 
 ## Quy ước
 - **Lưu file:** mọi file của app nằm trong `D:\OrthoSurg`. Dữ liệu nặng (CT, STL gốc, file Slicer/Blender, kết quả FEBio) để trong `data/`, và `data/` nằm trong `.gitignore` — không bao giờ commit.
 - **Nội dung tách khỏi code:** JSON/Markdown trong `content/`. Trường chung: `id`, `version`, `updatedAt`, `sources[]`, `status` (`draft` | `reviewed`), văn bản song ngữ `{ vi, en }` có bản `short` (rút gọn) và `detail` (chi tiết). Chế độ học chỉ hiện nội dung `reviewed`.
 - File 3D/FEA nặng không nhúng vào JSON; JSON chỉ trỏ đường dẫn (models/*.glb).
-- **Chuyên môn:** Claude soạn nháp từ nguồn công khai, ghi nguồn, đánh dấu "CẦN XÁC MINH" chỗ chưa chắc; người dùng duyệt. Không chép nguyên văn. Hình AO Surgery Reference được phép dùng phi lợi nhuận (`docs/ao-permission.md`), kèm dòng nguồn. Implant tự sinh hình, không dùng CAD của hãng. Chỉ dùng CT/phim đã ẩn danh.
+- **Chuyên môn:** Claude soạn nháp từ nguồn công khai, ghi nguồn, đánh dấu "CẦN XÁC MINH" chỗ chưa chắc; người dùng duyệt. Không chép nguyên văn. Hình AO Surgery Reference được phép dùng phi lợi nhuận , kèm dòng nguồn (email cho phép lưu ở `docs/licenses/ao-permission.md`, chỉ trên máy, không commit). Giấy phép các nguồn khác (Visible Human CC BY 4.0…) lưu trong `docs/licenses/`. Implant tự sinh hình, không dùng CAD của hãng. Chỉ dùng CT/phim đã ẩn danh.
 - **Giao diện:** 5 tab Học · Ca bệnh · Bàn mổ 3D · Ôn tập · Tra cứu; nút Việt/Anh, Rút gọn/Chi tiết, dark mode. Vùng chạm ≥ 44 pt. Chạy tốt trên iPhone/iPad.
 - **Git:** commit nhỏ, message tiếng Việt.
 - **Làm việc:** từng bước, dừng chờ người dùng duyệt. Ý mới ngoài giai đoạn hiện tại ghi vào backlog, không chèn vào.

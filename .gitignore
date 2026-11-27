@@ -18,3 +18,7 @@ Thumbs.db
 
 # Claude Code: cài đặt cục bộ
 .claude/settings.local.json
+
+# Email cho phép của AO: giữ trên máy, không commit
+docs/ao-permission.md
+docs/licenses/ao-permission.md
