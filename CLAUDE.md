@@ -13,6 +13,7 @@ Web app (PWA) dạy nguyên lý và kỹ thuật kết hợp xương (KHX) cơ b
 - 3D (từ GĐ 1): React Three Fiber + drei, three-mesh-bvh, manifold-3d (Web Worker), gltf-transform.
 - 2D: Konva. Dữ liệu: Dexie, ts-fsrs, Fuse.js. Kiểm thử: Vitest, Playwright.
 - Không có backend. Deploy: GitHub Pages + Actions, HashRouter, vite-plugin-pwa.
+- Repo GitHub: **OrthoSurg** (Pages sẽ ở `/OrthoSurg/`, nên `base` của Vite đặt theo tên này khi deploy).
 - Script trên PC: Python (tools/). FEBio chỉ ở GĐ 6.
 
 ## Quy ước
