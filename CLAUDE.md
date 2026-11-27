@@ -43,7 +43,12 @@ src/lib/      content, progress, i18n, mesh, fea-io
 - `npm run build` — build bản tĩnh (loại hẳn nội dung `draft`).
 - `npm test` — Vitest: kiểm schema nội dung và khóa vi/en của file dịch.
 
-## Giai đoạn hiện tại: GĐ 0 · Nền móng
-Repo, CLAUDE.md, khung tab, các nút chuyển, schema nội dung.
-Xong khi: chạy được trên PC qua localhost, mở được trên iPad cùng Wi-Fi, 1 bài mẫu hiện song ngữ.
-Tiếp theo: GĐ 1 · Bàn mổ 3D cơ bản (nhập STL, cắt ổ gãy, nẹp vít, C-arm ảo).
+- Deploy: push lên `main` → GitHub Actions (`.github/workflows/deploy.yml`) chạy `npm test`, build, đưa lên https://olivernguyen2611.github.io/orthosurg/.
+
+## Đã xong
+- **GĐ 0 · Nền móng** (2026-11-27): repo, khung 5 tab (HashRouter), i18n vi/en, 3 nút Việt/Anh · Rút gọn/Chi tiết · Sáng/Tối/Theo máy (lưu localStorage), schema nội dung (`src/lib/content/`), bài mẫu M1 (draft), Vitest, deploy Pages. Đã thử trên PC và iPad.
+
+## Giai đoạn hiện tại: GĐ 1 · Bàn mổ 3D cơ bản
+Nhập STL, cắt ổ gãy, kéo mảnh, đặt K-wire, nẹp và vít, đo, giả lập C-arm. Chi tiết: `docs/plan.md`, mục "Bàn mổ 3D" (công cụ, thư viện) và bảng cách thao tác (ngón tay, Pencil, chuột).
+Xong khi: dựng được ca Weber B trên iPad; chiều dài vít đo trong app khớp với đo trong 3D Slicer.
+Tiếp theo: GĐ 2 · Mổ theo từng thì: ca Weber B.
