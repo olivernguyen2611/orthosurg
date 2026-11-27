@@ -1,0 +1,218 @@
+{
+  "id": "implants-weber-b",
+  "version": 2,
+  "updatedAt": "2026-11-27",
+  "status": "draft",
+  "note": "Thông số công bố, dùng để app tự sinh hình 3D. Đơn vị mm. Trường trong 'estimated' là giá trị thiết kế tạm vì không có số công bố; chỉ ảnh hưởng hình dáng, không ảnh hưởng tiêu chí chấm.",
+  "implants": [
+    {
+      "id": "plate-one-third-tubular-3.5",
+      "name": {
+        "vi": "Nẹp một phần ba ống 3.5",
+        "en": "One-third tubular plate 3.5"
+      },
+      "screwSize": 3.5,
+      "thickness": 1.0,
+      "widthRange": [
+        9.0,
+        11.0
+      ],
+      "width": 9.0,
+      "profile": "1/3 chu vi ống đường kính 12.0 mm",
+      "tubeDiameter": 12.0,
+      "holeSpacing": 12.0,
+      "holeCollar": true,
+      "holeShape": "bầu dục",
+      "holeLength": 6.0,
+      "holeWidth": 4.0,
+      "lengthsByHoles": {
+        "3": 37,
+        "4": 49,
+        "5": 61,
+        "6": 73
+      },
+      "sources": [
+        {
+          "field": "thickness, holeCollar",
+          "title": "AO Surgery Reference — Plates",
+          "url": "https://www2.aofoundation.org/wps/portal/surgerymobile?Language=en&contentUrl=%2Fsrg%2Fpopup%2Ffurther_reading%2FPFxM2%2FDRAFT_322_Plates-1-2.jsp&soloState=precomp&title="
+        },
+        {
+          "field": "width 9.0, profile, holeSpacing",
+          "title": "Hipokrat 1/3 Tubular Plate",
+          "url": "https://hipokrat.com.tr/en/urun/1-3-tubular-plate/"
+        },
+        {
+          "field": "width 11, holeSpacing, tube 12",
+          "title": "GPC Medical One Third Tubular Plates with Collar",
+          "url": "https://www.gpcmedical.com/1017/639C/one-third-tubular-plates-with-collar.html"
+        },
+        {
+          "field": "lengthsByHoles",
+          "title": "Acumed Small Fragment Base Set Surgical Technique",
+          "url": "https://www.acumed.net/wp-content/uploads/2017/12/Acumed-Surgical-Technique-EN-Small-Fragment-Base-Set-TMA10-01-E.pdf"
+        },
+        {
+          "field": "thickness 1, width 9, 2–12 lỗ dài 25–145 mm",
+          "title": "Wheeless — One-Third Tubular Plates",
+          "url": "https://www.wheelessonline.com/orthopaedics/one-third-tubular-plates/"
+        }
+      ],
+      "toVerify": [
+        "Bệnh viện dùng hãng nào: bề rộng 9 hay 11 mm"
+      ],
+      "collarHeight": 0.5,
+      "endRadius": 4.5,
+      "estimated": [
+        "holeLength",
+        "holeWidth",
+        "collarHeight",
+        "endRadius"
+      ]
+    },
+    {
+      "id": "screw-cortex-3.5",
+      "name": {
+        "vi": "Vít vỏ 3.5",
+        "en": "Cortex screw 3.5"
+      },
+      "thread": "HA",
+      "threadDiameter": 3.5,
+      "coreDiameter": 2.4,
+      "pitch": 1.25,
+      "headDiameter": 6.0,
+      "headHeight": 2.8,
+      "hexWidth": 2.5,
+      "drillPilot": 2.5,
+      "drillGliding": 3.5,
+      "tap": 3.5,
+      "sources": [
+        {
+          "field": "threadDiameter, coreDiameter, pitch, headDiameter",
+          "title": "Synthes 204.012 listing (Primis Medical)",
+          "url": "https://primismedical.com/products/204-012"
+        },
+        {
+          "field": "headDiameter 6.0, pitch, coreDiameter",
+          "title": "VOI 3.5 mm cortical screw (Movora)",
+          "url": "https://eustore.movora.com/3-5mm-cortical-screw-self-tap-hex42mm-11986"
+        },
+        {
+          "field": "hexWidth 2.5",
+          "title": "Medimetal 3.5 mm screw",
+          "url": "https://www.medicalexpo.com/prod/medimetal/product-69306-759353.html"
+        },
+        {
+          "field": "drillPilot, drillGliding, tap",
+          "title": "AO Surgery Reference — lag screw and neutralization plate",
+          "url": "https://surgeryreference.aofoundation.org/orthopedic-trauma/adult-trauma/malleoli/basic-technique/fibula-oblique-b-fracture-lag-screw-and-neutralization-plate"
+        }
+      ],
+      "toVerify": [
+        "Một số hãng dùng đầu 5.0–5.9 mm"
+      ],
+      "lengthRange": [
+        10,
+        60
+      ],
+      "lengthStep": 2,
+      "estimated": [
+        "headHeight",
+        "lengthRange",
+        "lengthStep"
+      ]
+    },
+    {
+      "id": "screw-cancellous-4.0",
+      "name": {
+        "vi": "Vít xốp 4.0",
+        "en": "Cancellous screw 4.0"
+      },
+      "thread": "HB",
+      "threadDiameter": 4.0,
+      "coreDiameter": 1.9,
+      "pitch": 1.75,
+      "headDiameter": 6.0,
+      "headHeight": 2.8,
+      "shaftDiameter": 2.3,
+      "hexWidth": 2.5,
+      "drillPilot": 2.5,
+      "variants": [
+        "fully threaded",
+        "partially threaded"
+      ],
+      "lengthRange": [
+        10,
+        80
+      ],
+      "lengthStep": 2,
+      "partialThreadLength": 12,
+      "sources": [
+        {
+          "field": "threadDiameter, coreDiameter, pitch, headDiameter, hexWidth",
+          "title": "Medimetal 4.0 mm cancellous screw",
+          "url": "https://www.medicalexpo.com/prod/medimetal/product-69306-759356.html"
+        },
+        {
+          "field": "shaftDiameter 2.3",
+          "title": "Synthes 206.030 listing",
+          "url": "https://reach.dog/shop/primis-medical/products/206-03"
+        },
+        {
+          "field": "drillPilot, lengthRange, lengthStep",
+          "title": "Indian Orthopaedic cancellous screw 4 mm",
+          "url": "https://www.indianorthopaedic.com/723/cancellous-screw-4mm.htm"
+        },
+        {
+          "field": "partialThreadLength 12 (vít 30 mm)",
+          "title": "Synthes 206.030 listing",
+          "url": "https://reach.dog/shop/primis-medical/products/206-03"
+        }
+      ],
+      "toVerify": [
+        "Chiều dài ren của các cỡ vít dài hơn 30 mm"
+      ],
+      "estimated": [
+        "headHeight"
+      ]
+    },
+    {
+      "id": "k-wire",
+      "name": {
+        "vi": "Kim Kirschner",
+        "en": "K-wire"
+      },
+      "diameters": [
+        1.0,
+        1.25,
+        1.6,
+        2.0
+      ],
+      "length": 150,
+      "sources": [
+        {
+          "field": "1.0 mm / 150 mm, trocar",
+          "title": "GUDID — Merete K-Wires trocar tip",
+          "url": "https://accessgudid.nlm.nih.gov/devices/04048266155610"
+        },
+        {
+          "field": "1.25 mm / 150 mm, trocar",
+          "title": "GUDID — mahe medical K-wire 1.25/150",
+          "url": "https://accessgudid.nlm.nih.gov/devices/EMAH00403101250"
+        },
+        {
+          "field": "1.6 mm / 150 mm, trocar",
+          "title": "GUDID — mahe medical K-wire 1.6/150",
+          "url": "https://accessgudid.nlm.nih.gov/devices/EMAH00403100160"
+        },
+        {
+          "field": "2.0 mm / 150 mm, trocar",
+          "title": "GUDID — mahe medical K-wire 2.0/150",
+          "url": "https://accessgudid.nlm.nih.gov/devices/EMAH00403100200"
+        }
+      ],
+      "toVerify": [],
+      "tip": "trocar"
+    }
+  ]
+}
