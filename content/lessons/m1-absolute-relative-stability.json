@@ -1,6 +1,6 @@
 {
   "id": "m1-absolute-relative-stability",
-  "version": 1,
+  "version": 2,
   "updatedAt": "2026-11-27",
   "status": "draft",
   "module": "M1",
@@ -25,7 +25,10 @@
   "sections": [
     {
       "id": "what-is-stability",
-      "heading": { "vi": "Vững là gì", "en": "What stability means" },
+      "heading": {
+        "vi": "Vững là gì",
+        "en": "What stability means"
+      },
       "body": {
         "short": {
           "vi": "Độ vững của một kết hợp xương là mức di lệch còn lại ở ổ gãy khi chịu tải. Không di lệch là vững tuyệt đối; có di lệch nhỏ, nằm trong giới hạn cho phép là vững tương đối.",
@@ -39,21 +42,27 @@
     },
     {
       "id": "absolute-stability",
-      "heading": { "vi": "Vững tuyệt đối", "en": "Absolute stability" },
+      "heading": {
+        "vi": "Vững tuyệt đối",
+        "en": "Absolute stability"
+      },
       "body": {
         "short": {
           "vi": "Cần nắn chỉnh giải phẫu và ép liên mảnh (vít ép mảnh, nẹp ép, néo ép). Xương liền trực tiếp, không có can. Dùng cho gãy nội khớp và gãy đơn giản (ví dụ thân hai xương cẳng tay, mắt cá ngoài Weber B).",
           "en": "Requires anatomical reduction and interfragmentary compression (lag screw, compression plate, tension band). Bone heals directly, without callus. Used for articular fractures and simple fractures (e.g. forearm shaft, Weber B lateral malleolus)."
         },
         "detail": {
-          "vi": "Cách tạo vững tuyệt đối: nắn chỉnh giải phẫu, sau đó ép các mặt gãy vào nhau để ma sát và lực ép giữ chúng không trượt. Các cách ép liên mảnh hay dùng:\n\n- Vít ép mảnh (lag screw): lỗ trượt ở vỏ gần, ren chỉ bắt ở vỏ xa.\n- Nẹp ép: ép qua lỗ nẹp động hoặc dụng cụ căng nẹp.\n- Néo ép (tension band): biến lực kéo thành lực ép ở mặt gãy, như ở bánh chè và mỏm khuỷu.\n- Nẹp trung hòa (bảo vệ): không tự tạo ép, mà bảo vệ vít ép mảnh khỏi lực xoắn và uốn.\n\nKiểu liền xương: liền xương trực tiếp (kỳ đầu). Ở chỗ hai mặt gãy tiếp xúc, các \"nón cắt\" của hủy cốt bào và tạo cốt bào đi xuyên qua đường gãy và tái tạo xương; ở khe rất hẹp, xương lấp khe trước rồi mới tái tạo. Không có can nên trên phim không thấy can; đường gãy mờ dần.\n\nChỉ định thường gặp:\n\n- Gãy nội khớp: cần mặt khớp phẳng để tránh thoái hóa khớp.\n- Gãy thân xương đơn giản cần trục và xoay chính xác, như thân hai xương cẳng tay.\n- Gãy đơn giản mà có thể nắn kín hoặc mở chính xác, như mắt cá ngoài Weber B (vít ép mảnh + nẹp trung hòa).\n\nCái giá phải trả: muốn nắn chỉnh giải phẫu thường phải bộc lộ ổ gãy, nên dễ làm tổn thương mạch nuôi mảnh xương. Liền xương trực tiếp cũng chậm hơn, nên kết hợp xương phải giữ vững trong thời gian dài.",
-          "en": "How absolute stability is achieved: anatomical reduction followed by compression of the fracture surfaces, so friction and compressive force prevent them from sliding. Common ways to compress the fragments:\n\n- Lag screw: gliding hole in the near cortex, thread engaging only the far cortex.\n- Compression plate: through the dynamic compression holes or with an articulated tension device.\n- Tension band: converts tensile force into compression at the fracture, as in the patella and olecranon.\n- Neutralisation (protection) plate: creates no compression itself but protects the lag screw from bending and torsion.\n\nType of healing: direct (primary) bone healing. Where the surfaces touch, \"cutting cones\" of osteoclasts and osteoblasts cross the fracture line and remodel it; in very narrow gaps, bone first fills the gap and then remodels. There is no callus, so none is seen on X-ray; the fracture line gradually fades.\n\nTypical indications:\n\n- Articular fractures: a congruent joint surface reduces the risk of post-traumatic arthritis.\n- Simple shaft fractures that need exact axis and rotation, such as forearm shaft fractures.\n- Simple fractures that can be reduced precisely, such as a Weber B lateral malleolus (lag screw + neutralisation plate).\n\nThe trade-off: anatomical reduction often requires exposing the fracture, which can damage the blood supply of the fragments. Direct healing is also slower, so the fixation must stay stable for a long time."
+          "vi": "Cách tạo vững tuyệt đối: nắn chỉnh giải phẫu, sau đó ép các mặt gãy vào nhau để ma sát và lực ép giữ chúng không trượt. Các cách ép liên mảnh hay dùng:\n\n- Vít ép mảnh (lag screw): lỗ trượt ở vỏ gần, ren chỉ bắt ở vỏ xa.\n- Nẹp ép: ép qua lỗ nẹp động hoặc dụng cụ căng nẹp.\n- Néo ép (tension band): biến lực kéo thành lực ép ở mặt gãy, như ở bánh chè và mỏm khuỷu. Ở mắt cá trong, AO Surgery Reference hiện gọi cách buộc chỉ thép hình số 8 là \"cerclage compression wiring\" thay cho \"tension band wiring\", vì cơ chế néo ép không áp dụng được nhất quán cho mọi thành phần của khối cố định.\n- Nẹp trung hòa (bảo vệ): không tự tạo ép, mà bảo vệ vít ép mảnh khỏi lực xoắn và uốn.\n\nKiểu liền xương: liền xương trực tiếp (kỳ đầu). Ở chỗ hai mặt gãy tiếp xúc, các \"nón cắt\" của hủy cốt bào và tạo cốt bào đi xuyên qua đường gãy và tái tạo xương; ở khe rất hẹp, xương lấp khe trước rồi mới tái tạo. Không có can nên trên phim không thấy can; đường gãy mờ dần.\n\nChỉ định thường gặp:\n\n- Gãy nội khớp: cần mặt khớp phẳng để tránh thoái hóa khớp.\n- Gãy thân xương đơn giản cần trục và xoay chính xác, như thân hai xương cẳng tay.\n- Gãy đơn giản mà có thể nắn kín hoặc mở chính xác, như mắt cá ngoài Weber B (vít ép mảnh + nẹp trung hòa).\n\nCái giá phải trả: muốn nắn chỉnh giải phẫu thường phải bộc lộ ổ gãy, nên dễ làm tổn thương mạch nuôi mảnh xương. Liền xương trực tiếp cũng chậm hơn, nên kết hợp xương phải giữ vững trong thời gian dài.",
+          "en": "How absolute stability is achieved: anatomical reduction followed by compression of the fracture surfaces, so friction and compressive force prevent them from sliding. Common ways to compress the fragments:\n\n- Lag screw: gliding hole in the near cortex, thread engaging only the far cortex.\n- Compression plate: through the dynamic compression holes or with an articulated tension device.\n- Tension band: converts tensile force into compression at the fracture, as in the patella and olecranon. For the medial malleolus, the AO Surgery Reference now calls the figure-of-eight wiring \"cerclage compression wiring\" instead of \"tension band wiring\", because the tension band mechanism cannot be applied consistently to every component of the fixation.\n- Neutralisation (protection) plate: creates no compression itself but protects the lag screw from bending and torsion.\n\nType of healing: direct (primary) bone healing. Where the surfaces touch, \"cutting cones\" of osteoclasts and osteoblasts cross the fracture line and remodel it; in very narrow gaps, bone first fills the gap and then remodels. There is no callus, so none is seen on X-ray; the fracture line gradually fades.\n\nTypical indications:\n\n- Articular fractures: a congruent joint surface reduces the risk of post-traumatic arthritis.\n- Simple shaft fractures that need exact axis and rotation, such as forearm shaft fractures.\n- Simple fractures that can be reduced precisely, such as a Weber B lateral malleolus (lag screw + neutralisation plate).\n\nThe trade-off: anatomical reduction often requires exposing the fracture, which can damage the blood supply of the fragments. Direct healing is also slower, so the fixation must stay stable for a long time."
         }
       }
     },
     {
       "id": "relative-stability",
-      "heading": { "vi": "Vững tương đối", "en": "Relative stability" },
+      "heading": {
+        "vi": "Vững tương đối",
+        "en": "Relative stability"
+      },
       "body": {
         "short": {
           "vi": "Nắn chỉnh chức năng (đúng chiều dài, trục, xoay) rồi bắc cầu qua ổ gãy bằng đinh nội tủy, nẹp bắc cầu hoặc cố định ngoài. Xương liền qua can. Dùng cho gãy nhiều mảnh ở thân và hành xương.",
@@ -67,7 +76,10 @@
     },
     {
       "id": "perren-strain",
-      "heading": { "vi": "Thuyết biến dạng (strain) của Perren", "en": "Perren's strain theory" },
+      "heading": {
+        "vi": "Thuyết biến dạng (strain) của Perren",
+        "en": "Perren's strain theory"
+      },
       "body": {
         "short": {
           "vi": "Biến dạng = cử động ổ gãy ÷ độ rộng khe gãy. Khe nhỏ thì cùng một cử động gây biến dạng lớn, mô liền xương bị đứt. Vì vậy gãy đơn giản (khe nhỏ) cần vững tuyệt đối; gãy nhiều mảnh (cử động chia cho nhiều khe) chịu được vững tương đối.",
@@ -81,7 +93,10 @@
     },
     {
       "id": "choosing",
-      "heading": { "vi": "Chọn kiểu vững", "en": "Choosing the type of stability" },
+      "heading": {
+        "vi": "Chọn kiểu vững",
+        "en": "Choosing the type of stability"
+      },
       "body": {
         "short": {
           "vi": "Nội khớp hoặc gãy đơn giản → vững tuyệt đối. Gãy nhiều mảnh ở thân hoặc hành xương → vững tương đối. Đừng trộn hai kiểu trên cùng một ổ gãy.",
@@ -98,7 +113,8 @@
     "Ngưỡng biến dạng mô (mô hạt ~100%, sụn ~10%, xương lá ~2%): đối chiếu với Perren 2002 và AO Principles bản 3.",
     "Liền khe (gap healing): AO Principles nêu ngưỡng độ rộng khe cụ thể; bài đang chưa ghi số, xem có cần thêm không.",
     "Ví dụ chỉ định 'thân xương đùi' cho vững tương đối: ý chung, nhưng gãy đơn giản thân đùi vẫn dùng đinh nội tủy; xem có cần nói rõ hơn không.",
-    "Câu 'liền xương gián tiếp thường nhanh hơn': kiểm lại cách diễn đạt theo nguồn."
+    "Câu 'liền xương gián tiếp thường nhanh hơn': kiểm lại cách diễn đạt theo nguồn.",
+    "Có cần một tên tiếng Việt cho \"cerclage compression wiring\" không, hay giữ nguyên thuật ngữ AO; và có nên đổi cả ví dụ bánh chè, mỏm khuỷu sang tên mới không (AO mới xác nhận ở trang mắt cá trong)."
   ],
   "related": [],
   "sources": [
@@ -113,9 +129,14 @@
       "note": "CẦN XÁC MINH số chương"
     },
     {
-      "title": "AO Surgery Reference — Basic technique: absolute and relative stability",
-      "url": "https://surgeryreference.aofoundation.org/",
-      "field": "absolute-stability, relative-stability, choosing"
+      "title": "AO Surgery Reference — Malleoli, basic technique: Fibula oblique B fracture, lag screw and neutralization plate",
+      "url": "https://surgeryreference.aofoundation.org/orthopedic-trauma/adult-trauma/malleoli/basic-technique/fibula-oblique-b-fracture-lag-screw-and-neutralization-plate",
+      "field": "absolute-stability, choosing (ví dụ Weber B)"
+    },
+    {
+      "title": "AO Surgery Reference — Malleoli, basic technique: Medial transverse fracture, cerclage compression wiring",
+      "url": "https://surgeryreference.aofoundation.org/orthopedic-trauma/adult-trauma/malleoli/basic-technique/medial-transverse-fracture-cerclage-compression-wiring",
+      "field": "absolute-stability (tên gọi cerclage compression wiring)"
     }
   ]
 }
